@@ -157,6 +157,30 @@ Second half of the MCP server catalog. The first half — Development, Databases
 
 ---
 
+### Orkas VideoStudio MCP
+
+**Package**: [`@orkas-ai/video-studio`](https://www.npmjs.com/package/@orkas-ai/video-studio) · [Source and setup](https://github.com/Orkas-AI/Orkas-VideoStudio) · MIT. Tested with version `2026.12.10`.
+
+**Features**:
+- Inspect, trim, join, and reframe local media files
+- Work with editable timelines, captions, and local MP4 export
+- Use the server over stdio from a coding assistant
+
+**Installation** (Node.js 22+ and `ffmpeg` and `ffprobe` on your `PATH`):
+
+```json
+{
+  "orkas-video-studio": {
+    "command": "npx",
+    "args": ["--yes", "--package=@orkas-ai/video-studio", "ovs-mcp"]
+  }
+}
+```
+
+Add this entry to your client's MCP server configuration. To check the setup, call `edit_probe` on a local MP4, then call `edit_trim` with that input, `start_sec: 0.5`, `duration_sec: 1`, and a separate output path. Use `ffprobe` to confirm the output duration. These local tools require no provider credentials. Optional media generation needs a configured provider.
+
+---
+
 ## Cloud Services
 
 ### AWS MCP

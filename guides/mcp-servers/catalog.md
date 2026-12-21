@@ -708,4 +708,4 @@ See [`building.md`](./building.md) for the build, test, and publish walkthrough.
 
 **Last Updated**: 2026-10-21
 
-**Total Servers**: 40 entries across 11 categories (both catalog files; includes archived entries kept for migration notes)
+**Total Servers**: 41 entries across 11 categories (both catalog files; includes archived entries kept for migration notes)
